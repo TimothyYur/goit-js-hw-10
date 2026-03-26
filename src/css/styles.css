@@ -8,8 +8,8 @@
 @import url('./reset.css');
 @import url('./base.css');
 @import url('./container.css');
-@import url('./gallery.css');
-@import url('./form.css');
+@import url('./timer.css');
+@import url('./snackbar.css');
 
 /* Sections style */
 @import url('./header.css');
